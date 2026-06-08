@@ -1,0 +1,9 @@
+marimo
+pandas
+numpy
+scikit-learn
+joblib
+plotly
+spotipy
+requests
+python-dotenv

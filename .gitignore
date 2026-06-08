@@ -216,3 +216,10 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+data/spotify_data.csv
+data/tracks_features.csv
+data/tracks.csv
+models/logistic_regression_k12.joblib
+models/random_forest_k12.joblib
+models/scaler.joblib
+.DS_Store
